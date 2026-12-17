@@ -1,0 +1,97 @@
+Balanced panel: 19 forces (Merseyside + 18 donors), 30 pre + 9 post months
+Dropped (incomplete): cambridgeshire, cheshire, humberside, lancashire, lincolnshire, norfolk, surrey, west_midlands, west_yorkshire 
+
+Cross-validating ... 
+ lambda = 0.00000; sigma2 = 0.00000; MSPE = 0.09015
+ lambda = 0.04082; sigma2 = 0.00004; MSPE = 0.08045
+ lambda = 0.08163; sigma2 = 0.00017; MSPE = 0.06240
+ lambda = 0.12245; sigma2 = 0.00036; MSPE = 0.05643
+ lambda = 0.16327; sigma2 = 0.00062; MSPE = 0.05343
+ lambda = 0.20408; sigma2 = 0.00095; MSPE = 0.05080
+ lambda = 0.24490; sigma2 = 0.00136; MSPE = 0.04946
+ lambda = 0.28571; sigma2 = 0.00184; MSPE = 0.04831
+ lambda = 0.32653; sigma2 = 0.00240; MSPE = 0.04770
+ lambda = 0.36735; sigma2 = 0.00303; MSPE = 0.04715
+ lambda = 0.40816; sigma2 = 0.00373; MSPE = 0.04682
+ lambda = 0.44898; sigma2 = 0.00451; MSPE = 0.04626
+ lambda = 0.48980; sigma2 = 0.00533; MSPE = 0.04513
+ lambda = 0.53061; sigma2 = 0.00614; MSPE = 0.04435
+ lambda = 0.57143; sigma2 = 0.00693; MSPE = 0.04367
+ lambda = 0.61224; sigma2 = 0.00772; MSPE = 0.04328
+ lambda = 0.65306; sigma2 = 0.00856; MSPE = 0.04308
+ lambda = 0.69388; sigma2 = 0.00941; MSPE = 0.04277
+ lambda = 0.73469; sigma2 = 0.01027; MSPE = 0.04262*
+ lambda = 0.77551; sigma2 = 0.01111; MSPE = 0.04268
+ lambda = 0.81633; sigma2 = 0.01198; MSPE = 0.04278
+ lambda = 0.85714; sigma2 = 0.01289; MSPE = 0.04301
+ lambda = 0.89796; sigma2 = 0.01385; MSPE = 0.04319
+ lambda = 0.93878; sigma2 = 0.01485; MSPE = 0.04355
+ lambda = 0.97959; sigma2 = 0.01588; MSPE = 0.04363
+ lambda = 1.02041; sigma2 = 0.01685; MSPE = 0.04369
+ lambda = 1.06122; sigma2 = 0.01774; MSPE = 0.04382
+ lambda = 1.10204; sigma2 = 0.01866; MSPE = 0.04395
+ lambda = 1.14286; sigma2 = 0.01961; MSPE = 0.04411
+ lambda = 1.18367; sigma2 = 0.02046; MSPE = 0.04435
+ lambda = 1.22449; sigma2 = 0.02133; MSPE = 0.04463
+ lambda = 1.26531; sigma2 = 0.02221; MSPE = 0.04490
+ lambda = 1.30612; sigma2 = 0.02299; MSPE = 0.04525
+ lambda = 1.34694; sigma2 = 0.02379; MSPE = 0.04555
+ lambda = 1.38776; sigma2 = 0.02462; MSPE = 0.04586
+ lambda = 1.42857; sigma2 = 0.02548; MSPE = 0.04615
+ lambda = 1.46939; sigma2 = 0.02636; MSPE = 0.04644
+ lambda = 1.51020; sigma2 = 0.02716; MSPE = 0.04680
+ lambda = 1.55102; sigma2 = 0.02790; MSPE = 0.04715
+ lambda = 1.59184; sigma2 = 0.02866; MSPE = 0.04750
+ lambda = 1.63265; sigma2 = 0.02944; MSPE = 0.04787
+ lambda = 1.67347; sigma2 = 0.03010; MSPE = 0.04826
+ lambda = 1.71429; sigma2 = 0.03071; MSPE = 0.04875
+ lambda = 1.75510; sigma2 = 0.03135; MSPE = 0.04928
+ lambda = 1.79592; sigma2 = 0.03199; MSPE = 0.04981
+ lambda = 1.83673; sigma2 = 0.03265; MSPE = 0.05035
+ lambda = 1.87755; sigma2 = 0.03333; MSPE = 0.05091
+ lambda = 1.91837; sigma2 = 0.03402; MSPE = 0.05146
+ lambda = 1.95918; sigma2 = 0.03472; MSPE = 0.05200
+ lambda = 2.00000; sigma2 = 0.03544; MSPE = 0.05249
+
+ lambda* = 0.7346939
+
+[B] Matrix completion, balanced panel: ATT = -0.302 (-17.6%)
+
+[C] Classic SC donor weights (>= 1%):
+           force weight
+          london  0.558
+   thames-valley  0.316
+ south-yorkshire  0.126
+Pre-period RMSPE = 0.203 (14% of Merseyside's pre mean 1.46)
+ATT = -0.115 (-7.5%)
+
+[D] Placebo-in-space (19 units):
+  RMSPE-ratio rank: 16 -> p = 0.842
+  Average-gap rank (authors' statistic): 5 -> one-sided p = 0.263
+  Same, only placebos with pre-RMSPE <= 2x Merseyside (18 units): p = 0.222
+
+[E] In-time placebo (fake Jul 2016): mean gap Jul16-Jun17 = 0.019 (real effect -0.115)
+
+[F] Leave-one-out:
+         dropped    att     pct rmspe_pre
+          london -0.283 -16.670     0.259
+ south-yorkshire -0.093  -6.145     0.203
+   thames-valley -0.167 -10.572     0.205
+
+[G] Specifications:
+                    specification donors    att     pct rmspe_pre placebo_p
+           Quarterly means (main)     18 -0.115  -7.512     0.203     0.263
+         Every month as predictor     18 -0.118  -7.682     0.203     0.263
+                  Half-year means     18 -0.148  -9.460     0.213     0.211
+                  London excluded     17 -0.283 -16.670     0.259     0.111
+          Suspect series excluded     14 -0.167 -10.567     0.205     0.267
+ Suspect series + London excluded     13 -0.283 -16.681     0.259     0.143
+                                                                                     top_donors
+                                          london 0.56; thames-valley 0.32; south-yorkshire 0.13
+     london 0.52; thames-valley 0.29; south-yorkshire 0.08; derbyshire 0.06; staffordshire 0.05
+                                  london 0.47; hampshire 0.29; thames-valley 0.14; suffolk 0.08
+ avon_somerset 0.43; staffordshire 0.22; bedfordshire 0.15; hampshire 0.13; leicestershire 0.08
+                                             london 0.48; derbyshire 0.37; south-yorkshire 0.13
+ avon_somerset 0.43; staffordshire 0.22; bedfordshire 0.15; hampshire 0.14; leicestershire 0.07
+
+Done.

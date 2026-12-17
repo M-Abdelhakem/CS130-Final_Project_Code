@@ -1,0 +1,7 @@
+"specification","donors","att","pct","rmspe_pre","placebo_p","top_donors"
+"Quarterly means (main)",18,-0.114989478492421,-7.51233426518235,0.203179712087275,0.263157894736842,"london 0.56; thames-valley 0.32; south-yorkshire 0.13"
+"Every month as predictor",18,-0.117803824343032,-7.68207274593255,0.202705590122777,0.263157894736842,"london 0.52; thames-valley 0.29; south-yorkshire 0.08; derbyshire 0.06; staffordshire 0.05"
+"Half-year means",18,-0.147912976288257,-9.45977538392304,0.213079954303097,0.210526315789474,"london 0.47; hampshire 0.29; thames-valley 0.14; suffolk 0.08"
+"London excluded",17,-0.283209545206544,-16.6702126891629,0.258522094178256,0.111111111111111,"avon_somerset 0.43; staffordshire 0.22; bedfordshire 0.15; hampshire 0.13; leicestershire 0.08"
+"Suspect series excluded",14,-0.167269972928039,-10.5669360115012,0.205342217503412,0.266666666666667,"london 0.48; derbyshire 0.37; south-yorkshire 0.13"
+"Suspect series + London excluded",13,-0.283422023068556,-16.6806332934037,0.258523265944627,0.142857142857143,"avon_somerset 0.43; staffordshire 0.22; bedfordshire 0.15; hampshire 0.14; leicestershire 0.07"
