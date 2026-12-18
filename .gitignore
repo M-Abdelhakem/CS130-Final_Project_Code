@@ -1,0 +1,7 @@
+.rlib-gsynth-1.0.9/
+.Rhistory
+.DS_Store
+# Dataverse terms: data must be downloaded from Dataverse, not redistributed
+data/
+# model objects contain the data
+output/*.rds
